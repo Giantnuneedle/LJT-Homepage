@@ -12,4 +12,4 @@ citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxia
 
 **Authors:** Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
 
-**Code:** [Vision4Chart](https://github.com/hkust-nlp/Vision4Chart)
+**Code repository:** Vision4Chart
