@@ -12,4 +12,4 @@ citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (2024). On the Univers
 
 **Authors:** Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He.
 
-**Code:** [Universal_Truthfulness_Hyperplane](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
+**Code repository:** Universal_Truthfulness_Hyperplane
