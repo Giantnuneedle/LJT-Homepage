@@ -9,7 +9,7 @@ redirect_from:
 
 # About
 
-Junteng Liu is a first-year PhD candidate at the HKUST NLP Group and a Ph.D. student in Computer Science at the Hong Kong University of Science and Technology. Junteng Liu's research focuses on natural language processing and machine learning.
+Junteng Liu is a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology and a member of the HKUST NLP Group, led by Professor Junxian He. Junteng Liu's research focuses on natural language processing and machine learning.
 
 ## Research Interests
 
